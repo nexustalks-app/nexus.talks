@@ -47,9 +47,16 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             className="group inline-flex items-center gap-3 transition-transform active:scale-95"
             title="Return to Nexus.talks home"
           >
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-wine text-white font-serif font-bold text-lg shadow-lg shadow-wine/30 border-t border-white/25 transition-transform duration-200 group-hover:scale-105">
-              N
-            </span>
+            <div className="relative h-11 w-11 overflow-hidden rounded-2xl shadow-lg shadow-wine/30 border border-white/25 transition-transform duration-200 group-hover:scale-105 shrink-0">
+              <Image
+                src="/icon-192.png?v=2"
+                alt="Nexus.talks"
+                width={44}
+                height={44}
+                className="h-full w-full object-cover"
+                priority
+              />
+            </div>
             <span className="font-serif text-2xl font-bold tracking-tight text-white drop-shadow-sm">
               Nexus<span className="text-[#D98293]">.</span>talks
             </span>
@@ -102,9 +109,16 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         {/* Mobile Header Wordmark */}
         <div className="absolute top-4 left-4 right-4 z-10 flex items-center justify-between animate-fade-down">
           <Link href="/" className="inline-flex items-center gap-2">
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-wine text-white font-serif font-bold text-xs shadow-md border-t border-white/20">
-              N
-            </span>
+            <div className="relative h-8 w-8 overflow-hidden rounded-xl shadow-md border border-white/20 shrink-0">
+              <Image
+                src="/icon-192.png?v=2"
+                alt="Nexus.talks"
+                width={32}
+                height={32}
+                className="h-full w-full object-cover"
+                priority
+              />
+            </div>
             <span className="font-serif text-lg font-bold tracking-tight text-white">
               Nexus<span className="text-[#D98293]">.</span>talks
             </span>
@@ -142,9 +156,16 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
               className="inline-flex items-center gap-2.5 group"
               title="Return to home"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-wine text-white font-serif font-bold text-xs shadow-sm border-t border-white/20 transition-transform group-hover:scale-105">
-                N
-              </span>
+              <div className="relative h-8 w-8 overflow-hidden rounded-xl shadow-sm border border-white/20 transition-transform group-hover:scale-105 shrink-0">
+                <Image
+                  src="/icon-192.png?v=2"
+                  alt="Nexus.talks"
+                  width={32}
+                  height={32}
+                  className="h-full w-full object-cover"
+                  priority
+                />
+              </div>
               <span className="font-serif text-lg font-bold tracking-tight text-charcoal dark:text-white">
                 Nexus<span className="text-wine">.</span>talks
               </span>

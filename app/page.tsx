@@ -48,9 +48,16 @@ export default async function HomePage() {
             className="flex items-center gap-2.5 group transition-transform active:scale-95 shrink-0 whitespace-nowrap"
             title="Nexus.talks"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-wine font-serif font-bold text-white shadow-sm border-t border-white/20 transition-transform duration-150 group-hover:scale-105">
-              N
-            </span>
+            <div className="relative h-9 w-9 overflow-hidden rounded-xl shadow-sm border border-white/20 transition-transform duration-150 group-hover:scale-105 shrink-0">
+              <Image
+                src="/icon-192.png?v=2"
+                alt="Nexus.talks"
+                width={36}
+                height={36}
+                className="h-full w-full object-cover"
+                priority
+              />
+            </div>
             <span className="font-serif text-xl sm:text-2xl font-bold tracking-tight text-charcoal dark:text-foreground">
               Nexus<span className="text-wine dark:text-[#E2A6B3]">.</span>talks
             </span>

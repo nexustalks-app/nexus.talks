@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import { User } from '@supabase/supabase-js';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   MessageSquare,
@@ -98,13 +99,20 @@ export function Sidebar({ user, profile }: SidebarProps) {
         <div className="liquid-glass-dock-desktop relative flex flex-col items-center my-auto w-[58px] rounded-[29px] p-1.5 py-3 gap-1 shadow-2xl">
           {/* Top Zone: Brand Monogram & Quick Actions */}
           <div className="flex flex-col items-center gap-1.5 w-full">
-            {/* Brand Monogram Jewel */}
+            {/* Brand Logo Jewel */}
             <Link
               href="/conversations"
-              className="flex h-10 w-10 items-center justify-center rounded-2xl bg-gradient-to-br from-[#802B43] via-[#631D35] to-[#451222] text-white font-serif font-black text-[15px] shadow-md shadow-wine/40 border border-white/35 transition-transform duration-150 ease-out hover:scale-105 active:scale-95"
+              className="group relative flex h-10 w-10 items-center justify-center rounded-2xl overflow-hidden shadow-md shadow-wine/40 border border-white/35 transition-transform duration-150 ease-out hover:scale-105 active:scale-95 shrink-0"
               title="Nexus.talks — Home"
             >
-              N
+              <Image
+                src="/icon-192.png?v=2"
+                alt="Nexus.talks — Home"
+                width={40}
+                height={40}
+                className="h-full w-full object-cover"
+                priority
+              />
             </Link>
 
             {/* Quick Create Action — Restrained tint & subtle outline */}
