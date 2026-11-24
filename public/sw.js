@@ -1,10 +1,17 @@
 // Nexus.talks Service Worker — Lightweight PWA Foundation
-const CACHE_NAME = 'nexus-talks-v1';
+const CACHE_NAME = 'nexus-talks-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(['/icon.svg', '/icon-192.png', '/icon-512.png', '/icon-maskable-192.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/favicon.ico']).catch(() => {});
+      return cache.addAll([
+        '/icon-192.png?v=2',
+        '/icon-512.png?v=2',
+        '/icon-maskable-192.png?v=2',
+        '/icon-maskable-512.png?v=2',
+        '/apple-touch-icon.png?v=2',
+        '/favicon.ico?v=2'
+      ]).catch(() => {});
     })
   );
   self.skipWaiting();
