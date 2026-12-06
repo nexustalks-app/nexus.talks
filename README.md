@@ -2,6 +2,8 @@
 
 A modern real-time messaging application built with Next.js, TypeScript, Tailwind CSS, and Supabase.
 
+Creator: Aasif ([GitHub](https://github.com/theaasiff) · [Portfolio](https://theaasiff.github.io/))
+
 ## Phase 1 - Foundation Complete ✓
 
 This phase establishes the core foundation:
